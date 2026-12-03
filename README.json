@@ -39,7 +39,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T09:34:26Z",
-                "open_issues": 688,
+                "open_issues": 689,
                 "owner": "tensorflow",
                 "repo": "datasets",
                 "stars": 4610,
@@ -466,7 +466,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:23:25.717Z",
+    "last_updated": "2026-12-03T08:05:22.775Z",
     "original_repository_info": {
       "archived": false,
       "description": "Supplementary material for our paper \"THERE IS NO DATA LIKE MORE DATA\" is provided.",
